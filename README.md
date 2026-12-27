@@ -1,5 +1,23 @@
 ## Hi there 👋
 
+## 💻 Tech Stack & Currently Learning（
+
+### Programming Languages
+[![Languages](https://skillicons.dev/icons?i=java,python,js)](https://skillicons.dev)
+
+### Frontend
+[![Frontend](https://skillicons.dev/icons?i=html,css,react,nextjs,vite)](https://skillicons.dev)
+
+### Backend
+[![Backend](https://skillicons.dev/icons?i=spring,fastapi,nodejs)](https://skillicons.dev)
+
+### Databases
+[![Databases](https://skillicons.dev/icons?i=mysql,postgres,sqlite)](https://skillicons.dev)
+
+### Development Tools
+[![Tools](https://skillicons.dev/icons?i=git,github,linux,apple,vim,idea,vscode,nginx)](https://skillicons.dev)
+
+
 <!--
 **ResonFang/ResonFang** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
