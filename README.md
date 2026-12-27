@@ -1,4 +1,10 @@
-## Hi there 👋
+
+
+
+# Hi there, I'm Reson Fang 👋
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&width=650&lines=Keep+Learning%2C+Keep+Building!)](https://github.com/DenverCoder1/readme-typing-svg)
+
 
 ## 💻 Tech Stack & Currently Learning
 
