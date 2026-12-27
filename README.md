@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-## 💻 Tech Stack & Currently Learning（
+## 💻 Tech Stack & Currently Learning
 
 ### Programming Languages
 [![Languages](https://skillicons.dev/icons?i=java,python,js)](https://skillicons.dev)
